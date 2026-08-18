@@ -1,0 +1,86 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables & Secrets (Keep .env.example tracked)
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# Node / Frontend dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.oxlintcache
+
+# Temporary & Working Files
+temp_output.mp4
+*.tmp
+*.log
+
+# Large YOLO Model Weights exceeding GitHub's 100MB limit
+# (Note: yolo11s.pt and yolo11n.pt are tracked; yolo11x.pt is >100MB and auto-downloaded by Ultralytics)
+yolo11x.pt
+vision/yolo11x.pt
+
+# SQLite locks & journals
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Operating System & Editor Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
