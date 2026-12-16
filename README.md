@@ -240,7 +240,7 @@ You can experience the complete incident lifecycle right from your browser:
    - **Stage 4 (Critical Stampede Risk)**: Stampede risk spikes to **CRITICAL (92/100)**. Decision support recommends *Open Exit Corridor D*.
 4. **Command Approval**: Click **`Officer Approve Recommendation`** in the Command Center.
 5. **Tactical Dispatch**: Switch to the **Security PWA** tab to see the assigned unit receive the dispatch. Click **`Mark Task Completed`**.
-6. **AI Incident Resolution**: Click **`Resolve Incident & Generate Gemini Report`** to generate and view the formal 4-part after-action incident audit.....
+6. **AI Incident Resolution**: Click **`Resolve Incident & Generate Gemini Report`** to generate and view the formal 4-part after-action incident audit.
 
 ---
 
